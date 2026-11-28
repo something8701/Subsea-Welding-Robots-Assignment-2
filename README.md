@@ -1,6 +1,6 @@
 # Underwater Welding Robot System
 
-![Underwater Welding Robot Demo](https://github.com/something8701/Subsea-Welding-Robots-Assignment-2/blob/main/UnderwaterWelding%20RobotDemo.png?raw=true)
+![Underwater Welding Robot Demo](Data/UnderwaterWelding%20RobotDemo.png)
 
 ## Project Overview
 
